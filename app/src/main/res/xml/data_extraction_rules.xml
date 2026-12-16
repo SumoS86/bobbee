@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12 and later. Nothing goes into a cloud backup (Google's): every folder Android would take from is left out
+    whole, so nothing added to the app later can slip in. What you listen to stays on the phone; a backup file from
+    Settings › Backup is the way to keep it.
+
+    A move straight from one phone to another takes everything, except the note of file dates to put back after a stop
+    (TagWriter's DateJournal): it's about files on this phone, as they are now. The notes of files being saved
+    (SongCopies) are in no_backup, which Android never takes.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+        <exclude domain="device_root" path="." />
+        <exclude domain="device_file" path="." />
+        <exclude domain="device_database" path="." />
+        <exclude domain="device_sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="file-dates.journal" />
+        <exclude domain="file" path="file-dates.journal.tmp" />
+    </device-transfer>
+</data-extraction-rules>

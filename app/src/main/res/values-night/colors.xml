@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bobbee's icon colours in dark mode: a white bee on charcoal. -->
+<resources>
+    <color name="bobbee_icon_bg">#FF292A27</color>
+    <color name="bobbee_icon_bee">#FFFFFFFF</color>
+</resources>

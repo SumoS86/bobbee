@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bobbee's icon colours: a dark brown bee on gold. The dark-mode pair is in values-night.
+  The app's own marks (BobbeeMark.kt) use the same four colours.
+-->
+<resources>
+    <color name="bobbee_icon_bg">#FFD7B665</color>
+    <color name="bobbee_icon_bee">#FF453B19</color>
+</resources>

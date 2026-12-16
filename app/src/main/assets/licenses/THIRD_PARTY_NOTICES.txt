@@ -1,0 +1,58 @@
+Bobbee: third-party notices
+============================
+
+Bobbee itself is licensed under the GNU General Public License, version 3 or (at your option) any later version (the
+LICENSE file in the source, and GPL-3.0.txt in this folder).
+It includes or links the software below. Versions are in gradle/libs.versions.toml. Full licence texts are the files named
+in this folder.
+
+
+Apache License 2.0   (Apache-2.0.txt)
+-------------------------------------
+- AndroidX and Jetpack: Activity, Core, Lifecycle, Navigation, Room, DataStore, Palette, Graphics Shapes, Media3, Glance (the home-screen widgets),
+  ProfileInstaller (installs the startup profile), and Jetpack Compose (UI, Foundation, Material 3, Material Icons). The Android Open Source
+  Project.
+  https://developer.android.com/jetpack
+- Kotlin standard library, kotlinx.coroutines and the Compose runtime artifacts from JetBrains. https://kotlinlang.org
+- Coil (image loading). https://github.com/coil-kt/coil
+- Okio. https://github.com/square/okio
+- Guava. https://github.com/google/guava
+- Accompanist Drawable Painter. https://github.com/google/accompanist
+- Reorderable (drag to reorder lists). https://github.com/Calvin-LL/Reorderable
+- Poko annotations. https://github.com/drewhamilton/Poko
+- JSpecify annotations. https://jspecify.dev
+- TagLib for Android, the wrapper around TagLib that reads audio tags (Kyant0/taglib). https://github.com/Kyant0/taglib
+
+
+MIT License   (MIT-materialkolor.txt)
+-------------------------------------
+- Material Color Utilities for Kotlin (materialkolor): builds colour schemes from a colour. It is a port of Google's
+  Material Color Utilities, which is Apache 2.0. https://github.com/jordond/materialkolor
+
+
+BSD 3-Clause License   (BSD-3-Clause-protobuf.txt)
+--------------------------------------------------
+- Protocol Buffers, bundled inside AndroidX DataStore and Glance.
+  https://github.com/protocolbuffers/protobuf
+
+
+SIL Open Font License 1.1   (GoogleSansFlex-OFL.txt)
+----------------------------------------------------
+- Google Sans Flex, the app's font. https://github.com/googlefonts/googlesans-flex
+
+
+GNU Lesser General Public License 2.1   (LGPL-2.1.txt)
+-------------------------------------------------------
+- TagLib, compiled into libtaglib.so inside the Kyant0/taglib package above. Used under the LGPL 2.1 (TagLib is also
+  offered under the MPL 1.1). https://taglib.org
+- jaudiotagger, used to write tags. https://bitbucket.org/ijabz/jaudiotagger
+
+Both libraries are used unmodified, as published Maven artifacts. Bobbee is built from source with Gradle, so either one
+can be replaced with your own build: change its entry in gradle/libs.versions.toml (or point Gradle at your own copy)
+and rebuild.
+
+
+Services (not bundled)
+----------------------
+- LRCLIB (https://lrclib.net) is asked for lyrics only when the user turns that on or starts a search. No lyrics are
+  included in Bobbee.

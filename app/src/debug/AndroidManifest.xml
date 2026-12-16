@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: a screen that shows the widget at each size, since test emulators have no launcher. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name="app.bobbee.music.widget.WidgetPreviewActivity" android:exported="true" />
+    </application>
+</manifest>
