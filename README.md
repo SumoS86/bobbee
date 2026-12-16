@@ -1,34 +1,46 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="112" alt="Bobbee's icon: a smiling bee wearing headphones">
+  <img src="docs/images/icon.png" width="80" alt="Bobbee's smiling bee in headphones">
 </p>
 
 <h1 align="center">Bobbee</h1>
 
-<p align="center">A music player for the songs on your phone.<br>No account, no ads, no tracking.</p>
-
-<p align="center"><a href="#download"><b>Download</b></a> · Android 10 or newer · free and open source</p>
-
-I wanted a music player with a lot in it that was still lovely to look at, so I made Bobbee. It plays the files you keep on your phone, takes its colours from the cover of whatever's playing, and remembers what you listen to without telling anyone.
-
 <p align="center">
-  <img src="docs/images/home.jpg" width="240" alt="Home, in honey colours while Flight of the Bumblebee plays: a grid of covers and a chart of the week's listening">
-  <img src="docs/images/player.jpg" width="240" alt="The player: a moonlit cover in a scalloped shape, with a wavy seekbar, on deep blue">
-  <img src="docs/images/lyrics.jpg" width="240" alt="Lyrics part-way through a line, filled in up to the word being sung">
+  <strong>A music player for the songs on your phone.</strong><br>
+  No account, no ads, no tracking.
 </p>
 
-<p align="center"><sub>The pictures use a sample library: public-domain music, covers drawn for the occasion, and nobody's real listening.</sub></p>
+<p align="center">
+  <a href="https://github.com/SumoS86/bobbee/releases/latest/download/bobbee.apk"><strong>Download Bobbee (APK)</strong></a> ·
+  <a href="#download">How to install</a><br>
+  <sub>Android 10 or newer · Free and open source</sub>
+</p>
+
+<p align="center">Want YouTube and downloads too? <a href="https://github.com/SumoS86/bobbee-plus">Try Bobbee+</a></p>
+
+<p align="center">
+  <img src="docs/images/home.jpg" width="31%" alt="Honey-coloured Home with a grid of covers and the week's listening while Flight of the Bumblebee plays">
+  <img src="docs/images/player.jpg" width="31%" alt="Clair de lune playing in midnight blue, with a moonlit cover and a wavy seekbar">
+  <img src="docs/images/lyrics.jpg" width="31%" alt="The words of Down by the Salley Gardens light up in time with the singing">
+</p>
+
+<p align="center"><sub>The sample library uses public-domain music, covers drawn for the occasion and nobody's real listening.</sub></p>
+
+<p align="center">
+  <a href="#what-its-like-to-use">Player</a> ·
+  <a href="#it-takes-care-with-your-files">Library</a> ·
+  <a href="#and-with-the-sound">Sound</a> ·
+  <a href="#as-pretty-as-you-like">Appearance</a> ·
+  <a href="#this-is-01">First release</a> ·
+  <a href="#permissions">Privacy</a>
+</p>
+
+I wanted a music player with a lot in it that was still lovely to look at, so I made Bobbee. It plays the files you keep on your phone, takes its colours from the cover of whatever's playing, and remembers what you listen to without telling anyone.
 
 ## What it's like to use
 
 **It changes colour with the music.** Put on something with a night-sky cover and the whole app goes midnight blue. Put on something with a bee on it and it turns honey. If you'd rather it stayed put, choose one colour, or use your wallpaper's.
 
 **The player moves with your thumb.** Pull up from the player and the queue comes with you, as far as you pull it. Drag the player down and the cover shrinks back into the little bar at the bottom. The lyrics open out of the button you tapped and fold back into it.
-
-<p align="center">
-  <img src="docs/images/queue.jpg" width="240" alt="The queue pulled halfway up over the player">
-  <img src="docs/images/forgotten-gems.jpg" width="240" alt="A smart playlist called Forgotten gems: played at least 5 times, not played in the last 90 days">
-  <img src="docs/images/recap.jpg" width="240" alt="A Recap page called A song for every month, with twelve covers">
-</p>
 
 **Lyrics fill in as they're sung.** When a song has timed words, each one lights up as it arrives, and three dots breathe through the instrumental bits so you know when to come back in. Bobbee looks in your own files first: the song's tags, or an `.lrc` file beside it.
 
@@ -37,6 +49,12 @@ I wanted a music player with a lot in it that was still lovely to look at, so I 
 **It finds songs you'd forgotten about.** Forgotten gems is a smart playlist you can start with: songs you've played at least five times, but not in the last 90 days. You can change its rules or write your own, using plays, ratings, vibes, genre, year and more. The list keeps itself up to date.
 
 **It keeps your history, for you.** Home shows your week. Further in there's a chart of your days, the hours you listen most, and a Recap of the year with a song for every month. You can share a Recap as a picture if you like. Bobbee never sends any of it anywhere by itself.
+
+<p align="center">
+  <img src="docs/images/queue.jpg" width="31%" alt="The queue pulled halfway up over the player">
+  <img src="docs/images/forgotten-gems.jpg" width="31%" alt="Forgotten gems collects songs played at least five times but not in the last 90 days">
+  <img src="docs/images/recap.jpg" width="31%" alt="A year in twelve covers on the Recap page A song for every month">
+</p>
 
 ## It takes care with your files
 
@@ -58,7 +76,7 @@ Crossfade, ReplayGain and the equalizer are off until you want them.
 
 ## As pretty as you like
 
-<img src="docs/images/look.jpg" width="240" align="right" alt="The Effects page, with Performance, Balanced and Pretty, and a setting for the velvet finish">
+<img src="docs/images/look.jpg" width="31%" align="right" alt="The Effects page, with Performance, Balanced and Pretty, and a setting for the velvet finish">
 
 Bobbee has a velvet finish, springy movement, covers that change shape and a seekbar with a wave in it. All of that takes some work from your phone, so you choose how much of it you want.
 
@@ -76,13 +94,17 @@ Battery Saver switches Bobbee to Performance on its own, and so does a phone tha
 
 Bobbee doesn't have any YouTube in it, and that's on purpose. I wanted to keep it separate, for people who'd rather have none at all.
 
-If you do want it, there's [Bobbee+](https://github.com/SumoS86/bobbee-plus): the same player with a YouTube page and downloads, as its own app.
+If you do want it, [Bobbee+](https://github.com/SumoS86/bobbee-plus) adds a YouTube page and downloads. The page stays off until you turn it on.
+
+You can keep both apps on your phone. Each has its own history, playlists and settings. To move them across, make a backup in **Settings → Backup** and restore it in the other app.
+
+If you edit the same song in both apps at once, you can lose a tag change. Finish in one app before switching.
 
 ## Download
 
-**[⬇ Download the latest APK](https://github.com/SumoS86/bobbee/releases/latest/download/bobbee.apk)** (Android 10 or newer)
+**[Download Bobbee for Android](https://github.com/SumoS86/bobbee/releases/latest/download/bobbee.apk)** · Android 10 or newer
 
-1. Open the link on your phone.
+1. Tap the download link on your phone.
 2. Open the downloaded `bobbee.apk`. If Android asks, allow your browser to install unknown apps.
 3. To update later, download from the same link and install over the old version. Your history, favourites, vibes and playlists stay.
 
