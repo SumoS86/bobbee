@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/SumoS86/bobbee/releases/latest/download/bobbee.apk"><strong>Download Bobbee (APK)</strong></a> ·
-  <a href="#download">How to install</a><br>
+  <a href="#download">How to install</a> ·
+  <a href="https://github.com/SumoS86/bobbee/issues/new">Report a bug</a><br>
   <sub>Android 10 or newer · Free and open source</sub>
 </p>
 
